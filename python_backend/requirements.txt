@@ -1,0 +1,15 @@
+# Core: face landmarks, head pose, webcam I/O
+mediapipe>=0.10.32
+opencv-python>=4.12.0.88
+numpy>=1.26
+
+# Backend transport
+websockets>=12.0
+python-dotenv>=1.0.0
+
+# Optional: head-mouse cursor control mode (--mouse flag)
+pyautogui>=0.9.54
+
+# Optional: Hume AI emotion analysis
+# (the script falls back to head-pose-only mode if no API key is provided)
+hume>=0.13
